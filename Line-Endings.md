@@ -1,0 +1,4 @@
+# Line Endings
+Line endings on the BBC Micro are typically LF, CR.  The line feed moves the cursor down one line  (or scrolls the screen up one line),  keeping the same column position; and the carriage return moves it to the beginning of the current line.  This is the opposite order to DOS / Windows line endings, which are CR LF.  Sometimes just a CR may be used.  The BBC Micro has the ability to add a line feed with a carriage return; the ordering was a necessary space-saving technique in the design of the MOS.
+
+DFSBuster includes the option to replace BBC-style LF, CR  or just CR endings with Unix-style LF endings when extracting a file; and to add them when inserting a file.  This allows detokenised BASIC programs  (as created using *SPOOL)  to be edited in a native editor.
