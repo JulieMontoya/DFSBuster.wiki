@@ -1,4 +1,4 @@
-# DFSBuster
+# DFS Catalogue Format
 The first two sectors  (=512 bytes)  of a disk are reserved for the Catalogue.  This contains one "disk" entry and up to 31 "file" entries.  Each entry occupies eight bytes in the first sector and eight bytes in the second sector.
 
 * The disc title (12 characters) is stored in bytes 0-7 and 256-259.
